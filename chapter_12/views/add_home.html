@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register Your Home</title>
+  </head>
+  <body>
+    <header>
+      <h1>Register your home here:</h1>
+    </header>
+    <main>
+      <form action="/host/add-home" method="POST">
+        <label for="houseName">House Name:</label>
+        <input
+          id="houseName"
+          type="text"
+          name="houseName"
+          placeholder="Enter your house name"
+          required
+        />
+        <button type="submit">Register Home</button>
+      </form>
+    </main>
+  </body>
+</html>

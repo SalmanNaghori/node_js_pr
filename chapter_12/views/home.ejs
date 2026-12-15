@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>airbnb</title>
+    <!-- <link rel="stylesheet" href="home.css" /> -->
+    <link rel="stylesheet" href="output.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1 class="text-ellipsis">Here are our registered Home</h1>
+    </header>
+    <main>
+      <a href="/host/add-home">Add Home</a>
+      <ul>
+        <% registeredHome.forEach(home =>{ %>
+        <li class="text-gray-700 hover:bg-red-500 transition-colors duration-0">
+          <%= home.houseName %>
+        </li>
+        <% }); %>
+      </ul>
+    </main>
+  </body>
+</html>
